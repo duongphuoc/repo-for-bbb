@@ -4,13 +4,14 @@
 
 // Thêm các thư viện C chuẩn
 #include <iostream>
-#include <using name space std>
 #include <fcntl.h>
 #include <unistd.h>
 #include <cstring> // Dùng cstring thay vì string.h trong C++
 #include <sys/types.h>
 #include <sys/stat.h>
 #include <cerrno>
+
+using namespace std;
 
 #define LED_SYSFS_PATH "/sys/class/simple_led/simple_led/simple_led"
 
